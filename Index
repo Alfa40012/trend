@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOP10IPTV - أفضل سيرفر IPTV 2024 | TREND IPTV</title>
+    <meta name="description" content="TREND IPTV - أفضل سيرفر IPTV مع دعم فني 24/7، اشترك الآن واستمتع بأكثر من 15000 قناة، قنوات beIN Sports مشفرة، أفلام ومسلسلات حصرية">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #ffffff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* ============ لوحة TREND ============ */
+        .trend-panel {
+            background: linear-gradient(135deg, #e63946, #c92a2a, #e63946);
+            border-radius: 30px;
+            padding: 40px;
+            margin: 30px 0;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 0 2px rgba(255, 255, 255, 0.1) inset;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .trend-panel::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(
+                45deg,
+                rgba(255, 255, 255, 0.05) 0px,
+                rgba(255, 255, 255, 0.05) 2px,
+                transparent 2px,
+                transparent 8px
+            );
+            animation: trendMove 20s linear infinite;
+        }
+        
+        @keyframes trendMove {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(20px, 20px); }
+        }
+        
+        .trend-title {
+            font-size: 5rem;
+            font-weight: 900;
+            letter-spacing: 10px;
+            text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+            background: linear-gradient(135deg, #fff, #ffd700, #fff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: trendGlow 2s ease-in-out infinite;
+            position: relative;
+            z-index: 1;
+        }
+        
+        @keyframes trendGlow {
+            0%, 100% { text-shadow: 0 0 20px rgba(255, 215, 0, 0.5); }
+            50% { text-shadow: 0 0 40px rgba(255, 215, 0, 0.8); }
+        }
+        
+        .trend-subtitle {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-top: 15px;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .trend-badge {
+            display: inline-block;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            padding: 10px 25px;
+            border-radius: 50px;
+            margin-top: 20px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* ============ قسم QR كود ============ */
+        .qr-section {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            border-radius: 30px;
+            padding: 50px;
+            margin: 50px 0;
+            text-align: center;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+        
+        .qr-title {
+            font-size: 2rem;
+            color: #e63946;
+            margin-bottom: 30px;
+            font-weight: 800;
+        }
+        
+        .qr-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .qr-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 20px;
+            display: inline-block;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .qr-box:hover {
+            transform: scale(1.05);
+        }
+        
+        .qr-code {
+            width: 180px;
+            height: 180px;
+            background: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .qr-code::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                90deg,
+                #fff 0px,
+                #fff 2px,
+                #000 2px,
+                #000 4px
+            );
+            opacity: 0.8;
+        }
+        
+        .qr-code::after {
+            content: 'SCAN ME';
+            position: absolute;
+            background: #e63946;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+            bottom: 10px;
+            right: 10px;
+        }
+        
+        .qr-text {
+            margin-top: 15px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #e63946;
+        }
+        
+        .qr-info {
+            text-align: right;
+            max-width: 300px;
+        }
+        
+        .qr-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #e63946;
+        }
+        
+        .qr-info p {
+            color: #ccc;
+            line-height: 1.8;
+        }
+        
+        /* ============ باقي الأقسام ============ */
+        .logo-section {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .logo-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 25px;
+            border: 3px solid #e63946;
+            box-shadow: 0 0 30px rgba(230, 57, 70, 0.5);
+        }
+        
+        .logo-text h1 {
+            font-size: 2.5rem;
+            margin-top: 15px;
+            background: linear-gradient(135deg, #fff, #e63946);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        /* الإحصائيات */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin: 50px 0;
+        }
+        
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-10px);
+            border-color: #e63946;
+            box-shadow: 0 15px 30px rgba(230, 57, 70, 0.2);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #e63946;
+        }
+        
+        /* المميزات */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin: 50px 0;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #e63946;
+        }
+        
+        .feature-card i {
+            font-size: 3rem;
+            color: #e63946;
+            margin-bottom: 15px;
+        }
+        
+        /* الأزرار */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #e63946, #c92a2a);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            margin: 10px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(230, 57, 70, 0.4);
+        }
+        
+        /* التقييمات */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* وسائل الدفع */
+        .payment-methods {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 50px 0;
+        }
+        
+        .payment-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .payment-item:hover {
+            transform: translateY(-5px);
+            background: #e63946;
+        }
+        
+        .payment-item i {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        /* Footer */
+        .footer {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 50px;
+            text-align: center;
+            border-top: 3px solid #e63946;
+        }
+        
+        /* زر الواتساب */
+        .whatsapp-btn {
+            position: fixed;
+            left: 20px;
+            bottom: 20px;
+            background: #25d366;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+            background: #1da851;
+        }
+        
+        /* ============ استجابة للموبايل ============ */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .trend-title {
+                font-size: 2.5rem;
+                letter-spacing: 5px;
+            }
+            
+            .trend-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .stats-grid,
+            .features-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .qr-container {
+                flex-direction: column;
+            }
+            
+            .qr-box {
+                margin-bottom: 20px;
+            }
+            
+            .btn {
+                padding: 12px 25px;
+                font-size: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.8rem;
+            }
+            
+            .payment-methods {
+                gap: 15px;
+            }
+            
+            .payment-item {
+                padding: 15px 20px;
+            }
+        }
+        
+        /* ============ للشاشات المتوسطة ============ */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .stats-grid,
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .trend-title {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 🔥 لوحة TREND الرئيسية -->
+        <div class="trend-panel">
+            <div class="trend-title">TREND</div>
+            <div class="trend-subtitle">IPTV</div>
+            <div class="trend-badge">
+                <i class="fas fa-star"></i> أفضل سيرفر IPTV 2024 <i class="fas fa-star"></i>
+            </div>
+        </div>
+        
+        <!-- الشعار -->
+        <div class="logo-section">
+            <img src="https://g.top4top.io/p_3641r1o041.png" alt="TOP10IPTV" class="logo-img">
+            <div class="logo-text">
+                <h1>TOP 10 IPTV</h1>
+                <p style="color: #ccc; margin-top: 10px;">TREND IPTV - رقم 1 في الخدمة والدعم</p>
+            </div>
+        </div>
+        
+        <!-- 📊 الإحصائيات -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" id="clients">0</div>
+                <div>عميل راضي</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="channels">0</div>
+                <div>قناة تلفزيونية</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="support">0</div>
+                <div>ساعة دعم فني</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="countries">0</div>
+                <div>دولة حول العالم</div>
+            </div>
+        </div>
+        
+        <!-- 🎯 المميزات -->
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-futbol"></i>
+                <h3>قنوات رياضية</h3>
+                <p>beIN Sports مشفرة بجودة 4K</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-film"></i>
+                <h3>أفلام ومسلسلات</h3>
+                <p>مكتبة ضخمة محدثة يومياً</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-satellite-dish"></i>
+                <h3>يعمل على SUNPLUS</h3>
+                <p>جميع أجهزة الاستقبال</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-headset"></i>
+                <h3>دعم فني 24/7</h3>
+                <p>فريق دعم متخصص</p>
+            </div>
+        </div>
+        
+        <!-- زر الاشتراك -->
+        <div style="text-align: center; margin: 30px 0;">
+            <a href="https://wa.me/201098256570" class="btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> اشترك الآن - خصم 30%
+            </a>
+            <a href="https://wa.me/201098256570?text=أريد تجربة مجانية" class="btn" style="background: linear-gradient(135deg, #c92a2a, #e63946);" target="_blank">
+                <i class="fas fa-gift"></i> جرب مجاناً 24 ساعة
+            </a>
+        </div>
+        
+        <!-- 💬 آراء العملاء -->
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="مروان" style="width: 60px; height: 60px; border-radius: 50%; margin-left: 15px; border: 2px solid #e63946;">
+                    <div>
+                        <h3 style="color: #e63946;">مروان</h3>
+                        <p style="color: #ccc;">إيطاليا ⭐⭐⭐⭐⭐</p>
+                    </div>
+                </div>
+                <p style="color: #ddd;">"TREND IPTV سيرفر رائع جداً، القنوات الرياضية بدون تقطيع، أنصح به بشدة!"</p>
+            </div>
+            <div class="testimonial-card">
+                <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="يارا" style="width: 60px; height: 60px; border-radius: 50%; margin-left: 15px; border: 2px solid #e63946;">
+                    <div>
+                        <h3 style="color: #e63946;">يارا</h3>
+                        <p style="color: #ccc;">السعودية ⭐⭐⭐⭐⭐</p>
+                    </div>
+                </div>
+                <p style="color: #ddd;">"أفضل سيرفر جربته، دعم فني سريع وتعامل راقي. TREND IPTV رقم 1"</p>
+            </div>
+        </div>
+        
+        <!-- 💳 وسائل الدفع -->
+        <div style="text-align: center; margin: 50px 0;">
+            <h2 style="color: #e63946; margin-bottom: 30px;">وسائل الدفع المتاحة</h2>
+            <div class="payment-methods">
+                <div class="payment-item">
+                    <i class="fab fa-apple-pay"></i>
+                    <div>Apple Pay</div>
+                </div>
+                <div class="payment-item">
+                    <i class="fab fa-cc-visa"></i>
+                    <div>Visa</div>
+                </div>
+                <div class="payment-item">
+                    <i class="fab fa-cc-mastercard"></i>
+                    <div>MasterCard</div>
+                </div>
+                <div class="payment-item">
+                    <i class="fab fa-cc-paypal"></i>
+                    <div>PayPal</div>
+                </div>
+                <div class="payment-item">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <div>الدفع عند الاستلام</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 📱 قسم QR كود - تحت خالص -->
+        <div class="qr-section">
+            <div class="qr-title">
+                <i class="fas fa-qrcode"></i> اسكن QR code للتواصل المباشر
+            </div>
+            <div class="qr-container">
+                <div class="qr-box">
+                    <div class="qr-code"></div>
+                    <div class="qr-text">واتساب مباشر</div>
+                </div>
+                <div class="qr-info">
+                    <h3><i class="fab fa-whatsapp"></i> تواصل معنا فوراً</h3>
+                    <p>اسكن الكود الآن واحصل على:</p>
+                    <p>✨ خصم 30% على الاشتراك الأول</p>
+                    <p>🎁 تجربة مجانية 24 ساعة</p>
+                    <p>🛠️ دعم فني فوري</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 🏁 Footer -->
+        <div class="footer">
+            <h3 style="color: #e63946;">TREND IPTV</h3>
+            <p style="margin: 15px 0;">يعمل على جميع أجهزة SUNPLUS - CEMEX - NEWGOLD - MARVEL - TAIGAR - MIDIAX - 4MAN - VIPER6060</p>
+            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 20px 0;">
+                <span class="device-tag" style="background: rgba(230,57,70,0.2); padding: 8px 15px; border-radius: 20px;">CEMEX</span>
+                <span class="device-tag" style="background: rgba(230,57,70,0.2); padding: 8px 15px; border-radius: 20px;">NEWGOLD</span>
+                <span class="device-tag" style="background: rgba(230,57,70,0.2); padding: 8px 15px; border-radius: 20px;">MARVEL</span>
+                <span class="device-tag" style="background: rgba(230,57,70,0.2); padding: 8px 15px; border-radius: 20px;">TAIGAR</span>
+                <span class="device-tag" style="background: rgba(230,57,70,0.2); padding: 8px 15px; border-radius: 20px;">MIDIAX</span>
+                <span class="device-tag" style="background: rgba(230,57,70,0.2); padding: 8px 15px; border-radius: 20px;">4MAN</span>
+                <span class="device-tag" style="background: rgba(230,57,70,0.2); padding: 8px 15px; border-radius: 20px;">VIPER6060</span>
+            </div>
+            <p style="color: #888; margin-top: 20px;">© 2024 TREND IPTV - جميع الحقوق محفوظة</p>
+            <p style="color: #888;">📞 الدعم الفني: +201098256570</p>
+        </div>
+    </div>
+    
+    <!-- زر الواتساب -->
+    <a href="https://wa.me/201098256570" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i> واتساب مباشر
+    </a>
+    
+    <script>
+        // عداد الأرقام
+        function animateNumber(element, target, duration) {
+            let start = 0;
+            let increment = target / (duration / 16);
+            let current = start;
+            
+            function update() {
+                current += increment;
+                if (current < target) {
+                    element.textContent = Math.floor(current).toLocaleString();
+                    requestAnimationFrame(update);
+                } else {
+                    element.textContent = target.toLocaleString();
+                }
+            }
+            update();
+        }
+        
+        // تشغيل العدادات عند تحميل الصفحة
+        document.addEventListener('DOMContentLoaded', function() {
+            animateNumber(document.getElementById('clients'), 12850, 2000);
+            animateNumber(document.getElementById('channels'), 15000, 2000);
+            animateNumber(document.getElementById('support'), 24, 1500);
+            animateNumber(document.getElementById('countries'), 35, 1800);
+        });
+        
+        // تحديث عداد الزوار كل دقيقة
+        let clientCount = 12850;
+        setInterval(() => {
+            clientCount += Math.floor(Math.random() * 5) + 2;
+            document.getElementById('clients').textContent = clientCount.toLocaleString();
+        }, 60000);
+    </script>
+</body>
+</html>
